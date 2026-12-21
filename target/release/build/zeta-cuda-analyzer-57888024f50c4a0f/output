@@ -1,0 +1,3 @@
+cargo:rerun-if-changed=cuda/zeta_kernel.cu
+cargo:rustc-link-search=native=.
+cargo:rustc-link-lib=dylib=zeta_cuda

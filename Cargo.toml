@@ -1,0 +1,13 @@
+# Cargo.toml
+[package]
+name = "zeta-cuda-analyzer"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+libc = "0.2"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
